@@ -1,12 +1,12 @@
 # Elden Ring DualSense
 
-[**Download the player ZIP · 0.2.0-alpha.16**](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.16/ERDualSense-Player-0.2.0-alpha.16.zip) · [Release notes and SHA-256](https://github.com/webberkami/elden-ring-dualsense-releases/releases/tag/v0.2.0-alpha.16)
+[**Download OneClick · 0.2.0-alpha.19**](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.19/ERDualSense-OneClick-0.2.0-alpha.19.zip) · [Download ME3](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.19/ERDualSense-ME3-0.2.0-alpha.19.zip) · [Release notes and SHA-256](https://github.com/webberkami/elden-ring-dualsense-releases/releases/tag/v0.2.0-alpha.19)
 
 Feel charged attacks, jump attacks, spells, hits, rolls and Torrent's hoofbeats. Adaptive triggers add resistance to charged attacks and supported held skills. The light bar tracks your health. Supports USB and experimental Bluetooth.
 
 ## Installation
 
-Windows x64 · Steam · Offline play only. Back up your saves. Extract the ZIP and choose **one** folder. GitHub's Code download only contains this guide.
+Windows x64 · Steam · Offline play only. Back up your saves. Download either package. OneClick includes portable ME3. ME3 is for an existing ME3 installation. GitHub's Code download only contains this guide.
 
 ### 01-OneClick — portable ME3 included
 
