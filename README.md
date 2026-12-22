@@ -1,8 +1,8 @@
 # Elden Ring DualSense
 
-[**Download OneClick · 0.2.0-alpha.19**](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.19/ERDualSense-OneClick-0.2.0-alpha.19.zip) · [Download ME3](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.19/ERDualSense-ME3-0.2.0-alpha.19.zip) · [Release notes and SHA-256](https://github.com/webberkami/elden-ring-dualsense-releases/releases/tag/v0.2.0-alpha.19)
+[**Download OneClick · 0.2.0-alpha.18**](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.18/ERDualSense-OneClick-0.2.0-alpha.18.zip) · [Download ME3](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.18/ERDualSense-ME3-0.2.0-alpha.18.zip) · [Release notes and SHA-256](https://github.com/webberkami/elden-ring-dualsense-releases/releases/tag/v0.2.0-alpha.18)
 
-Feel charged attacks, jump attacks, spells, hits, rolls and Torrent's hoofbeats. Adaptive triggers add resistance to charged attacks and supported held skills. The light bar tracks your health. Supports USB and experimental Bluetooth.
+Feel charged attacks, jump attacks, spells, hits, rolls and Torrent's hoofbeats. Adaptive triggers add resistance to charged attacks and supported held skills. The light bar tracks your health. Supports USB and experimental Bluetooth. The launcher detects the Windows system language automatically. Chinese uses Chinese. Other languages use English.
 
 ## Installation
 
