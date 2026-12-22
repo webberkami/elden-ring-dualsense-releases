@@ -24,4 +24,7 @@ Windows x64 · Steam · Offline play only. Back up your saves. Extract the ZIP a
 
 ## Feedback
 
+- 中文反馈请加入 QQ 群 **1141260097**
+- For feedback in other languages, [join our Discord](https://discord.gg/86A4wCeYEM).
+
 [Report an issue](https://github.com/webberkami/elden-ring-dualsense-releases/issues) with your mod version, launch method, controller connection and steps to reproduce.
