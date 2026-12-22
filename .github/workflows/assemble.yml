@@ -1,0 +1,23 @@
+name: Assemble verified alpha.16 player ZIP
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/assemble.yml']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verify and upload player package to draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: webberkami/elden-ring-dualsense-releases
+        run: |
+          set -euo pipefail
+          for id in 919680556 919683944 919683973 919684044 919684330 919686939 919688075 919688059 919688252 919688505 919688732 919688946 919689078 919690478 919689359 919689424 919689569 919689512 919689750 919689816 919689894 919690236 919686931 919685070; do
+            gh api -H 'Accept: application/octet-stream' "repos/webberkami/elden-ring-dualsense-releases/releases/assets/$id" >> ERDualSense-Player-0.2.0-alpha.16.zip
+          done
+          echo '11b384bbab0fcb9e205eb89bb32c0cb11181e36eafd1eb01e851f5e0fb1bbdc8  ERDualSense-Player-0.2.0-alpha.16.zip' | sha256sum -c -
+          gh release upload v0.2.0-alpha.16 ERDualSense-Player-0.2.0-alpha.16.zip
