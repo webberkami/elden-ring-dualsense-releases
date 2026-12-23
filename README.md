@@ -1,6 +1,6 @@
 # Elden Ring DualSense
 
-[**Download OneClick · 0.2.0-alpha.19**](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.19/ERDualSense-OneClick-0.2.0-alpha.19.zip) · [Download ME3](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.19/ERDualSense-ME3-0.2.0-alpha.19.zip) · [Both editions in one ZIP](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.19/ERDualSense-Player-0.2.0-alpha.19.zip) · [Release notes and SHA-256](https://github.com/webberkami/elden-ring-dualsense-releases/releases/tag/v0.2.0-alpha.19)
+[**Download OneClick · 0.2.0-alpha.21**](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.21/ERDualSense-OneClick-0.2.0-alpha.21.zip) · [Download Plugin · 0.2.0-alpha.21](https://github.com/webberkami/elden-ring-dualsense-releases/releases/download/v0.2.0-alpha.21/ERDualSense-Plugin-0.2.0-alpha.21.zip) · [Release notes and SHA-256](https://github.com/webberkami/elden-ring-dualsense-releases/releases/tag/v0.2.0-alpha.21)
 
 Feel charged attacks, jump attacks, spells, hits, rolls and Torrent's hoofbeats. Adaptive triggers add resistance to charged attacks and supported held skills. The light bar tracks your health. Supports USB and experimental Bluetooth. The launcher detects the Windows system language automatically. Chinese uses Chinese. Other languages use English.
 
@@ -8,15 +8,15 @@ Feel charged attacks, jump attacks, spells, hits, rolls and Torrent's hoofbeats.
 
 Windows x64 · Steam · Offline play only. Choose one edition. OneClick includes portable ME3. ME3 is for an existing ME3 installation. GitHub's Code download only contains this guide.
 
-### 01-OneClick — portable ME3 included
+### OneClick — portable ME3 included
 
-1. Extract the full OneClick ZIP, or use **01-OneClick** from the combined ZIP. Close Elden Ring and sign in to Steam.
+1. Extract the full OneClick ZIP to a fresh folder. Close Elden Ring and sign in to Steam.
 2. Run `Start.cmd`. Use `Settings.cmd` to test or adjust feedback.
 
-### 02-ME3 — for an existing ME3 installation
+### Plugin — for an existing ME2 or ME3 installation
 
-1. Copy `ERDualSense.me3` and the entire `ERDualSense` folder together into `%LOCALAPPDATA%\garyttierney\me3\config\profiles`.
-2. Sign in to Steam and run `ERDualSense\Start-ME3.cmd`.
+1. Extract the full Plugin ZIP. For ME2, place the `ERDualSense` folder beside `config_eldenring.toml` and register `ERDualSense/ERDualSense.dll` in `external_dlls`. For ME3, place the plugin folder beside your offline profile or use the included `ERDualSense.me3`.
+2. Sign in to Steam and run `ERDualSense\Start-ME3.cmd` for the included ME3 profile.
 
 **ME3 Manager:** Open `ERDualSense\Settings.cmd` first. Keep it open while launching the offline profile in Manager. You can close it after startup. See `INSTALL-ME3.txt` or `02-ME3/INSTALL.txt` for custom profiles.
 
