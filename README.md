@@ -22,7 +22,11 @@ Windows x64 · Steam · Offline play only. Choose one edition. OneClick includes
 
 ## Native vibration and troubleshooting
 
-On a fresh install, the mod tries to set in-game vibration to 0 once when the settings load. It leaves the setting at 0 on exit. If you keep an older `feedback.json`, set `block_native_rumble` to `true` to enable this behavior. If the mod cannot match a single standard save and settings layout, it skips the change. See `feedback.log` for the result.
+You don't need to change **Vibration** during installation. By default, the mod tries to set it to **0** once when the game settings load. It won't restore the previous value on exit.
+
+**Feeling two rumbles for a single hit?** Check `feedback.log` next to `feedback.json`. The mod skips the change if it can't identify a single standard save and matching settings. If **Vibration** is still above **0**, set it to **0** in the game.
+
+**Upgrading with an older configuration?** If `block_native_rumble` is `false` in `feedback.json`, change it to `true` to enable automatic setup on the next launch.
 
 If Steam still shows Elden Ring as running after exit, wait for it to finish syncing. Check `launcher.log` for leftover processes. The launcher does not terminate them automatically.
 
